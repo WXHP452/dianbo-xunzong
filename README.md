@@ -2,6 +2,8 @@
 
 一个电子信息学生的专业寻根。
 
+线上地址：<https://wxhp452.github.io/dianbo-xunzong/>
+
 这是一个用于《西南联大与现代中国》课程 5 分钟分享的纯静态单页网站：不做联大历史百科，而是用“一本教材、一只行李箱、一个系”三件物证，完成一次从真空管到课表的寻找。核心表达是：
 
 > 我心中的西南联大，首先是我所在院系和专业的来路。
@@ -79,31 +81,6 @@ imageAlt: "周荫阿《无线电实验》目录页"
 
 节点三当前按“一张合成图”处理。如果你更希望学院楼照片和官网截图作为两张独立图片分别替换，需要同时在 `data.js` 和 `script.js` 中增加第二张图片字段，当前版本未包含该结构。
 
-## 二维码替换
-
-页面目前使用 CSS 占位区，并显示“部署后替换为网站二维码”，没有生成假二维码。
-
-GitHub Pages 上线后：
-
-1. 用任意离线或可信工具为最终网址生成二维码（不要使用来路不明的在线生成服务）。
-2. 将二维码图片保存为 `assets/site-qr.png`。
-3. 把 `index.html` 中下面这段：
-
-```html
-<div class="qr-placeholder" id="qr-placeholder">
-  <span class="qr-placeholder__label">二维码占位区</span>
-  <span class="qr-placeholder__text">部署后替换为<br>网站二维码</span>
-</div>
-```
-
-替换为：
-
-```html
-<img class="qr-image" src="assets/site-qr.png" alt="扫码查看《电波寻踪：三件物证》" width="196" height="196">
-```
-
-`figcaption` 中的“课后可扫码看图文与来源”可以保留。`.qr-image` 样式已写在 `style.css` 中。
-
 ## 文案修改
 
 三个节点的标签、标题、寻找笔记、说明、来源和图片路径都只保存在 `data.js`：
@@ -180,13 +157,13 @@ https://YOUR_GITHUB_USERNAME.github.io/dianbo-xunzong/
 
 页面内全部使用相对路径，因此可以在 `/dianbo-xunzong/` 子路径下正常加载 CSS、JS 和三张图片。
 
-### 4. 替换正式图片与二维码
+### 4. 替换剩余物证图片
 
-按上面的“图片替换清单”和“二维码替换”更新文件后，提交并推送：
+按上面的“图片替换清单”替换剩余占位图后，提交并推送：
 
 ```bash
 git add .
-git commit -m "Replace placeholder images and add site QR code"
+git commit -m "Replace remaining placeholder images"
 git push
 ```
 
@@ -194,11 +171,10 @@ GitHub Pages 会自动重新发布。
 
 ## 部署前自查
 
-- [ ] 本地双击 `index.html` 能正常显示首屏、节点和终点区。
-- [ ] 三个节点均可点击展开，再次点击收起，切换时只有一个展开。
-- [ ] 手机宽度下节点纵向排列，页面没有横向滚动条。
-- [ ] 键盘 `←` / `→`、`Home` / `End`、`Esc` 工作正常。
-- [ ] 浏览器控制台无报错，网络面板没有外部站点请求。
-- [ ] GitHub Pages 上线后，`https://YOUR_GITHUB_USERNAME.github.io/dianbo-xunzong/` 下样式和图片均正常。
+- [x] 本地双击 `index.html` 能正常显示首屏、节点和终点区。
+- [x] 三个节点均可点击展开，再次点击收起，切换时只有一个展开。
+- [x] 手机宽度下节点纵向排列，页面没有横向滚动条。
+- [x] 键盘 `←` / `→`、`Home` / `End`、`Esc` 工作正常。
+- [x] 浏览器控制台无报错，网络面板没有外部站点请求。
+- [x] GitHub Pages 上线后，`https://wxhp452.github.io/dianbo-xunzong/` 下样式和图片均正常。
 - [ ] 其余正式物证图已替换，`data.js` 中 `imageAlt` 已更新。
-- [ ] 二维码占位区已替换，或确认暂时保留占位文字。

@@ -790,7 +790,7 @@ a {
 
 .destination__quote {
   max-width: 34em;
-  margin: 0 auto clamp(40px, 6vw, 64px);
+  margin: 0 auto;
   padding: 0;
   color: var(--ink);
   font-family: var(--font-serif);
@@ -809,81 +809,6 @@ a {
 
 .destination__quote p {
   margin: 0;
-}
-
-.qr-panel {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  align-items: center;
-  margin: 0;
-}
-
-.qr-placeholder {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  align-items: center;
-  justify-content: center;
-  width: clamp(168px, 18vw, 196px);
-  aspect-ratio: 1;
-  padding: 1.25rem;
-  border: 1px dashed var(--line-strong);
-  background: rgba(252, 249, 243, 0.7);
-  text-align: center;
-}
-
-.qr-placeholder::before,
-.qr-placeholder::after {
-  content: "";
-  position: absolute;
-  width: 18px;
-  height: 18px;
-  border-color: var(--accent);
-  border-style: solid;
-}
-
-.qr-placeholder::before {
-  top: -1px;
-  left: -1px;
-  border-width: 2px 0 0 2px;
-}
-
-.qr-placeholder::after {
-  right: -1px;
-  bottom: -1px;
-  border-width: 0 2px 2px 0;
-}
-
-.qr-placeholder__label {
-  color: var(--accent);
-  font-size: 0.68rem;
-  font-weight: 600;
-  line-height: 1.5;
-  letter-spacing: 0.16em;
-}
-
-.qr-placeholder__text {
-  max-width: 9em;
-  color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.7;
-}
-
-.qr-image {
-  width: clamp(168px, 18vw, 196px);
-  height: auto;
-  padding: 10px;
-  border: 1px solid var(--line);
-  background: #fff;
-}
-
-.qr-caption {
-  color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.7;
-  letter-spacing: 0.06em;
 }
 
 /* ---------- 页脚 ---------- */
@@ -1106,10 +1031,6 @@ a {
     font-size: 1.12rem;
   }
 
-  .qr-placeholder,
-  .qr-image {
-    width: 170px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
