@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="《电波寻踪：三件物证》——一个电子信息学生的专业寻根。">
+  <title>电波寻踪：三件物证｜一个电子信息学生的专业寻根</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#evidence">跳到三件物证</a>
+
+  <header class="hero">
+    <div class="hero__content">
+      <p class="hero__course">课程分享：寻找我心中的西南联大</p>
+      <h1 class="hero__title">
+        <span class="hero__title-main">电波寻踪：</span>
+        <span class="hero__title-accent">三件物证</span>
+      </h1>
+      <p class="hero__subtitle">一个电子信息学生的专业寻根</p>
+      <p class="hero__lead">我想用三件东西，寻找我心中的西南联大。</p>
+      <button class="start-button" id="start-button" type="button">
+        <span>开始寻找</span>
+        <span class="start-button__arrow" aria-hidden="true">↓</span>
+      </button>
+    </div>
+
+    <aside class="hero__index" id="hero-index" aria-hidden="true" hidden>
+      <p class="hero__index-heading">物证索引</p>
+      <ol class="hero__index-list" id="hero-index-list"></ol>
+    </aside>
+  </header>
+
+  <main id="main-content">
+    <section class="evidence-section" id="evidence" aria-labelledby="evidence-heading">
+      <header class="section-header">
+        <div>
+          <p class="section-kicker">展签 01—03</p>
+          <h2 id="evidence-heading">三件物证</h2>
+        </div>
+        <p class="section-hint">点击物证展开寻找笔记；键盘 ← → 可切换。</p>
+      </header>
+
+      <div class="evidence-stage">
+        <div class="evidence-rail" aria-hidden="true">
+          <svg class="evidence-rail__line" viewBox="0 0 1200 44" preserveAspectRatio="none" focusable="false">
+            <path d="M0 22.0 L10 24.81 L20 25.62 L30 25.06 L40 25.01 L50 25.56 L60 24.82 L70 22.07 L80 19.21 L90 18.31 L100 18.89 L110 19.03 L120 18.51 L130 19.17 L140 21.85 L150 24.76 L160 25.75 L170 25.16 L180 24.94 L190 25.42 L200 24.83 L210 22.22 L220 19.27 L230 18.19 L240 18.78 L250 19.1 L260 18.65 L270 19.17 L280 21.71 L290 24.7 L300 25.87 L310 25.28 L320 24.87 L330 25.27 L340 24.83 L350 22.36 L360 19.34 L370 18.08 L380 18.66 L390 19.15 L400 18.8 L410 19.18 L420 21.57 L430 24.62 L440 25.97 L450 25.4 L460 24.83 L470 25.13 L480 24.81 L490 22.5 L500 19.42 L510 17.99 L520 18.53 L530 19.18 L540 18.95 L550 19.21 L560 21.44 L570 24.53 L580 26.05 L590 25.54 L600 24.81 L610 24.98 L620 24.76 L630 22.62 L640 19.53 L650 17.91 L660 18.39 L670 19.2 L680 19.09 L690 19.27 L700 21.32 L710 24.42 L720 26.13 L730 25.68 L740 24.8 L750 24.84 L760 24.7 L770 22.74 L780 19.64 L790 17.85 L800 18.25 L810 19.19 L820 19.23 L830 19.34 L840 21.21 L850 24.3 L860 26.18 L870 25.83 L880 24.82 L890 24.7 L900 24.62 L910 22.84 L920 19.77 L930 17.8 L940 18.1 L950 19.17 L960 19.37 L970 19.42 L980 21.11 L990 24.16 L1000 26.21 L1010 25.97 L1020 24.85 L1030 24.57 L1040 24.53 L1050 22.93 L1060 19.9 L1070 17.78 L1080 17.95 L1090 19.13 L1100 19.5 L1110 19.53 L1120 21.04 L1130 24.03 L1140 26.23 L1150 26.12 L1160 24.9 L1170 24.45 L1180 24.42 L1190 23.0 L1200 20.05"/>
+          </svg>
+          <div class="evidence-rail__dots" id="evidence-rail-dots"></div>
+        </div>
+        <div class="evidence-track" id="evidence-track" role="group" aria-label="三件物证"></div>
+      </div>
+
+      <article class="evidence-detail" id="evidence-detail" hidden>
+        <div class="detail-media">
+          <div class="detail-image-mat">
+            <div class="detail-image-frame">
+              <img class="detail-image" id="detail-image" alt="" width="1600" height="1100">
+              <span class="detail-image-fallback" id="detail-image-fallback" hidden>图片待替换</span>
+            </div>
+          </div>
+        </div>
+        <div class="detail-copy" aria-live="polite" aria-atomic="true">
+          <h3 class="detail-title" id="detail-title"></h3>
+          <div class="detail-note">
+            <span class="detail-note__label">寻找笔记</span>
+            <blockquote class="detail-note__quote">
+              <p id="detail-note"></p>
+            </blockquote>
+          </div>
+          <p class="detail-desc" id="detail-desc"></p>
+          <p class="detail-source">
+            <span class="detail-source__label">来源</span>
+            <span class="detail-source__text" id="detail-source"></span>
+          </p>
+        </div>
+      </article>
+
+      <noscript>
+        <p class="noscript">本页的三件物证需要启用 JavaScript 才能展开。请开启后刷新页面。</p>
+      </noscript>
+    </section>
+
+    <section class="destination" id="destination" aria-labelledby="destination-heading">
+      <p class="section-kicker">终点</p>
+      <h2 class="lineage" id="destination-heading">
+        <span>一本教材</span>
+        <span class="lineage__arrow" aria-hidden="true">→</span>
+        <span>一只箱子</span>
+        <span class="lineage__arrow" aria-hidden="true">→</span>
+        <span>一个系</span>
+      </h2>
+      <blockquote class="destination__quote">
+        <p>我心中的西南联大，不在远方，在这条从真空管到我课表的线里。</p>
+      </blockquote>
+      <figure class="qr-panel">
+        <div class="qr-placeholder" id="qr-placeholder">
+          <span class="qr-placeholder__label">二维码占位区</span>
+          <span class="qr-placeholder__text">部署后替换为<br>网站二维码</span>
+        </div>
+        <figcaption class="qr-caption">课后可扫码看图文与来源</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>课程分享 · 云南师范大学 · 电子信息科学与技术</p>
+  </footer>
+</body>
+</html>
