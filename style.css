@@ -582,6 +582,10 @@ a {
   scroll-margin-top: clamp(16px, 4vh, 32px);
 }
 
+.evidence-detail.is-portrait {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+}
+
 .detail-media {
   display: flex;
   align-items: center;
@@ -608,6 +612,10 @@ a {
   aspect-ratio: 16 / 11;
   overflow: hidden;
   background: var(--paper-deep);
+}
+
+.evidence-detail.is-portrait .detail-image-frame {
+  aspect-ratio: 3 / 4;
 }
 
 .detail-image {
@@ -843,6 +851,10 @@ a {
 
 @media (max-width: 920px) {
   .evidence-detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .evidence-detail.is-portrait {
     grid-template-columns: minmax(0, 1fr);
   }
 

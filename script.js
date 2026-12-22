@@ -156,10 +156,15 @@
     detailDesc.textContent = item.desc;
     detailSource.textContent = item.source;
 
+    detail.classList.remove('is-portrait');
     detailImage.hidden = false;
     detailImageFallback.hidden = true;
     detailImage.alt = item.imageAlt || '';
     detailImage.src = item.image;
+
+    if (detailImage.complete) {
+      updateDetailOrientation();
+    }
   }
 
   function motionBehavior() {
@@ -200,14 +205,21 @@
     syncUI();
   }
 
+  function updateDetailOrientation() {
+    var isPortrait = detailImage.naturalWidth > 0 && detailImage.naturalHeight > detailImage.naturalWidth;
+    detail.classList.toggle('is-portrait', isPortrait);
+  }
+
   detailImage.addEventListener('error', function () {
     detailImage.hidden = true;
     detailImageFallback.hidden = false;
+    detail.classList.remove('is-portrait');
   });
 
   detailImage.addEventListener('load', function () {
     detailImage.hidden = false;
     detailImageFallback.hidden = true;
+    updateDetailOrientation();
   });
 
   track.addEventListener('keydown', function (event) {
